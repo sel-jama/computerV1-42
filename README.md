@@ -4,6 +4,8 @@
 
 A command-line solver for equations in one variable. It moves terms to one side, combines like powers, and solves constant, linear, and quadratic cases.
 
+![Quadratic roots. For x² − 5x + 6 = 0, the curve crosses the axis at 2 and 3.](docs/project-diagram.svg)
+
 ## Build and run
 
 Use Make and `g++` with C++11 support.
